@@ -1,5 +1,6 @@
 Commands allow you to control various settings and interact with the plugin.
 
+## Commands
 | Command | Description |
 | :---: | :---: |
 | /pt accept | Accept a party invitation |
