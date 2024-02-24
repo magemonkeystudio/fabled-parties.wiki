@@ -27,6 +27,8 @@ Experience Modifications
 Sharing
 | Settings | Options | Descriptions |
 | :---: | :---: | :---: |
-| type| `<type>` | none -> Disables item sharing<br/>sequential -> Members of the party take turns getting items, in a per-unit basis |
+| type| `<type>` | none -> Disables item sharing<br/>sequential -> Members of the party take turns getting items, in a per-unit basis<br/>random -> Each picked up item unit is granted to a random party member<br/>sequential-stack -> Members of the party take turns getting items, in a per-stack basis<br/>random-stack -> Each picked up item stack is granted to a random party member |
+| Settings | Options | Descriptions |
+| radius | `<amount>` | Maximum distance between party members for the item sharing to take effect, in blocks<br/>Set to -1 to enable regardless of distance |
 
 
